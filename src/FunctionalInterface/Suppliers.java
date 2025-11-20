@@ -2,7 +2,7 @@ package FunctionalInterface;
 
 import java.util.function.*;
 
-public class Types {
+public class Suppliers {
     public static void main(String[] args) {
 
         // Supplier
