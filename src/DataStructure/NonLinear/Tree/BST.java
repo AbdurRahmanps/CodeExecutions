@@ -1,4 +1,4 @@
-package DataStructure.NonLinear;
+package DataStructure.NonLinear.Tree;
 class Node {
     int data;
     Node left, right;
